@@ -8,10 +8,10 @@ Bitcoin community platform for Latin America
   ║                  ⠇⠸ ⠇⠸ ⠇⠱ ⠇⠱ ⠧⠤ ⠧⠤                 ║
   ╠══════════════════════════════════════════════════════╣
   ║                                                      ║
-  ║   This space is available!                           ║
+  ║   Iam Ironman Avengers Doomsday                      ║
   ║                                                      ║
   ╠══════════════════════════════════════════════════════╣
-  ║        Stream from 0.001 ETH/mo to add yours         ║
+  ║          Stream over 0.002 ETH/mo to change          ║
   ╚══════════════════════════════════════════════════════╝
                  ││                      ││
    ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
